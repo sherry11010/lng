@@ -1,0 +1,137 @@
+.news-block {
+    width: 100%;
+    background: #fff;
+    padding: 48px 0;
+}
+.news-block-inner {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.news-block-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f2c66;
+    margin-bottom: 30px;
+    padding-bottom:14px;
+    position:relative;
+}
+.news-block-title::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:60px;
+    height:3px;
+    background:linear-gradient(90deg,#4056c9,#40c98e);
+}
+.news-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid #eef0f3;
+}
+.news-item {
+    border-bottom: 1px solid #eef0f3;
+    transition: background-color 0.25s ease;
+}
+.news-item:hover {
+    background-color: #fafbfc;
+}
+.news-item-link {
+    display: flex;
+    gap: 20px;
+    padding: 24px 0;
+    text-decoration: none;
+    color: inherit;
+}
+.news-item-media {
+    flex: 0 0 180px;
+    width: 180px;
+    height: 120px;
+    overflow: hidden;
+    border-radius: 6px;
+    background-color: #f3f4f6;
+}
+.news-item-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.news-item-content {
+    flex: 1;
+    min-width: 0;
+}
+.news-item-title {
+    font-size: 20px;
+    margin: 0 0 10px;
+    color: #222;
+}
+.news-item-desc {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin:0 0 8px;
+}
+.news-item-meta {
+    font-size: 13px;
+    color:#888;
+}
+
+/* ========== 简洁分页样式 ========== */
+.news-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 30px;
+}
+.news-pagination button {
+    min-width: 36px;
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #374151;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.news-pagination button:hover:not(:disabled) {
+    border-color: #0f2c66;
+    color: #0f2c66;
+}
+.news-pagination button.active {
+    background-color: #0f2c66;
+    border-color: #0f2c66;
+    color: #ffffff;
+}
+.news-pagination button:disabled {
+    color: #9ca3af;
+    background-color: #f9fafb;
+    border-color: #e5e7eb;
+    cursor: not-allowed;
+}
+.news-pagination .page-total {
+    margin: 0 4px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+    .news-item-link {
+        flex-direction: column;
+        gap: 14px;
+    }
+    .news-item-media {
+        flex: 0 0 auto;
+        width: 100%;
+        height: 180px;
+    }
+    .news-item-title {
+        font-size: 16px;
+    }
+}

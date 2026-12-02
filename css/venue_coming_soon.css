@@ -1,0 +1,71 @@
+.main-content {
+    /*padding: 20px 20px;*/
+    max-width: 1200px;
+    margin: 0 auto;
+    /*display: none;*/
+}
+
+/* ========== Coming Soon 模块 ========== */
+.hotel-coming-soon-module {
+    background: linear-gradient(135deg, #002d8d 0%, #5687ed 100%);
+    border-radius: 16px;
+    padding: 50px 30px;
+    margin: 30px 0;
+    /*display: none;*/
+}
+
+.hotel-coming-soon-module.show {
+    display: block;
+}
+
+.coming-soon-inner {
+    text-align: center;
+    color: #fff;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.coming-soon-inner h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.coming-soon-inner p {
+    font-size: 18px;
+    opacity: 0.95;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+
+
+/* ========== 响应式 1200px ========== */
+@media (max-width: 1200px) {
+    .hotel-coming-soon-module {
+        padding: 45px 25px;
+        margin: 25px 0;
+    }
+    .coming-soon-inner h2 {
+        font-size: 32px;
+    }
+
+}
+
+/* ========== 响应式 768px ========== */
+@media (max-width: 768px) {
+    .hotel-coming-soon-module {
+        padding: 35px 20px;
+        margin: 20px 0;
+        border-radius: 12px;
+    }
+    .coming-soon-inner h2 {
+        font-size: 28px;
+    }
+    .coming-soon-inner p {
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+}
