@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const carouselContainer = document.getElementById('certCarousel-');
 
     let currentIndex = 0;
-    let itemsPerScreen = 3;
+    let itemsPerScreen = 4;
     let totalPages = 0;
     let autoPlayInterval;
     const AUTO_PLAY_TIME = 4000;
@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', function() {
         } else if (window.innerWidth <= 992) {
             itemsPerScreen = 2;
         } else {
-            itemsPerScreen = 3;
+            itemsPerScreen = 4;
         }
 
         totalPages = Math.ceil(speakerData.length / itemsPerScreen);
