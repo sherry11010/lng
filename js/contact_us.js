@@ -1,6 +1,6 @@
 
     const formConfig = {
-    pageTitle: "Contact Us | SAF Summit",
+    pageTitle: "Contact Us",
     mainTitle: "CONTACT US",
     descText: "Have any inquiries about sponsorship, speaking slots or participation? Fill the form below and we will reply shortly.",
     labels: {

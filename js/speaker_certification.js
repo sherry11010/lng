@@ -105,11 +105,6 @@
                 alt: "BBBSAF-2026-PNL-10280017"
             },
             {
-                id: 21,
-                imageUrl: "./images/cer_photos/BBBSAF-2026-PN-10290010.png",
-                alt: "BBBSAF-2026-PN-10290010"
-            },
-            {
                 id: 22,
                 imageUrl: "./images/cer_photos/BBBSAF-2026-PN-10290011.png",
                 alt: "BBBSAF-2026-PN-10290011"
