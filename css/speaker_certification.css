@@ -3,12 +3,13 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     padding: 40px 30px;
     box-sizing: border-box;
+    background: var(--lng-bg);
 }
 .speaker-cert-section * { box-sizing: border-box; }
 .speaker-cert-section .container { max-width: 1600px; margin: 0 auto; }
 
 .speaker-cert-section .section-header { text-align: center; margin-bottom: 40px; }
-.speaker-cert-section .section-header h2 { color: #002060; font-size: 28px; margin: 0 0 10px 0; text-transform: uppercase; }
+.speaker-cert-section .section-header h2 { color:var(--lng-title); font-size: 28px; margin: 0 0 10px 0; text-transform: uppercase; }
 .speaker-cert-section .section-header p { color: #64748b; font-size: 16px; margin: 0; }
 
 /* 轮播图容器：移除内部 padding，让图片尽量大 */
@@ -20,7 +21,7 @@
     border-radius: 8px;
     background: #ffffff;
     box-shadow: 0 15px 35px rgba(26, 54, 93, 0.08);
-    border-top: 5px solid #2563eb;
+    border-top: 5px solid var(--lng-accent);
 }
 
 .speaker-cert-section .carousel-track {
@@ -30,7 +31,7 @@
 
 /* ================= 核心修改：让图片撑满 ================= */
 .speaker-cert-section .cert-card {
-    flex: 0 0 50%; /* 电脑端一屏显示 2 张 */
+    flex: 0 0 25%; /* 电脑端一屏显示 2 张 */
     padding: 10px; /* 只留一点点缝隙 */
 }
 
@@ -62,7 +63,7 @@
     width: 50px;
     height: 50px;
     font-size: 20px;
-    color: #2563eb;
+    color: var(--lng-accent);
     border-radius: 50%;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     transition: all 0.3s ease;
@@ -109,13 +110,16 @@
 @media (max-width: 992px) {
     /* 平板尺寸：一屏显示 1 张，保证能看清字 */
     .speaker-cert-section .cert-card {
-        flex: 0 0 100%;
+        flex: 0 0 50%;
     }
 }
 
 /* 手机尺寸 */
 @media (max-width: 768px) {
     .speaker-cert-section .cert-card {
-        flex: 0 0 100%;
+        flex: 0 0 50%;
+    }
+    .speaker-cert-section .section-header h2{
+        font-size: 22px;
     }
 }

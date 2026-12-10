@@ -1,12 +1,12 @@
 .sponsor-top-banner {
-    background-color: #003399;
+    background-color: Var(--lng-secondary);
     width: 100%;
-    padding: 60px 30px;
+    padding: 30px 30px;
     text-align: center;
 }
 .sponsor-top-banner h2 {
     color: #ffffff;
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 700;
     margin-bottom: 16px;
 }
@@ -26,7 +26,7 @@
 .package-main-title {
     text-align: center;
     font-size: 26px;
-    color: #002060;
+    color: var(--lng-title);
     margin-bottom: 50px;
     font-weight: 600;
 }
@@ -116,15 +116,23 @@
     .package-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+    .package-main-title{
+        font-size: 22px;
+
+    }
 }
 @media (max-width: 768px) {
     .package-grid {
         grid-template-columns: 1fr;
     }
     .sponsor-top-banner h2 {
-        font-size: 30px;
+        font-size: 22px;
     }
     .card-price {
         font-size: 32px;
+    }
+    .package-main-title{
+        font-size: 22px;
+
     }
 }

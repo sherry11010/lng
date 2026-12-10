@@ -3,7 +3,7 @@
 .focus-requirements {
     padding: 60px 20px;
     /*background: #f8f9fa;*/
-    background: #ffffff;
+    background: var(--lng-bg);
 
     width: 100%;
 }
@@ -14,8 +14,8 @@
 }
 .section-main-title {
     text-align: center;
-    font-size: 32px;
-    color: #002060;
+    font-size: 28px;
+    color: var(--lng-title);
     margin-bottom: 40px;
     font-weight: 600;
     letter-spacing: 2px;
@@ -32,7 +32,7 @@
 
 /* 卡片基础样式 */
 .req-card {
-    background-color: #1b4030;
+    background-color: var(--lng-secondary);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 3px 12px rgba(0,0,0,0.08);
@@ -41,14 +41,14 @@
 }
 /* hover全局发光效果 */
 .req-card:hover {
-    border-color: #28a745;
-    box-shadow: 0 0 18px rgba(40, 167, 69, 0.35);
+    border-color: var(--lng-accent, #22B8CF);
+    box-shadow: 0 0 18px rgba(34, 184, 207, 0.35);
     transform: translateY(-4px);
 }
 /* 默认高亮卡片样式 */
 .req-card.card-highlight {
-    border-color: #28a745;
-    box-shadow: 0 0 15px rgba(40, 167, 69, 0.25);
+    border-color: var(--lng-accent, #22B8CF);
+    box-shadow: 0 0 15px rgba(34, 184, 207, 0.25);
 }
 
 /* 图片容器 */
@@ -113,6 +113,6 @@
         grid-template-columns: 1fr;
     }
     .section-main-title {
-        font-size: 26px;
+        font-size: 22px;
     }
 }

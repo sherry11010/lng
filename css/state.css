@@ -2,8 +2,8 @@
 .stats {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    background: linear-gradient(
-            313deg, #003399 0%, #082e63 100%);
+    background: var(--lng-secondary);
+
     padding: 5px 5px;
     gap: 20px;
 }
@@ -30,11 +30,11 @@
 @media screen and (max-width: 768px) {
     .stats {
         grid-template-columns: repeat(2, 1fr);
-        padding: 30px 15px;
+        padding: 5px 5px;
         row-gap: 30px;
     }
     .stat-number {
-        font-size: 30px;
+        font-size: 26px;
     }
     .stat-label {
         font-size: 13px;
@@ -44,14 +44,14 @@
 /* 手机 480px以下：单栏上下堆叠 */
 @media screen and (max-width: 480px) {
     .stats {
-        grid-template-columns: 1fr;
-        padding: 25px 12px;
-        row-gap: 24px;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 5px 5px;
+        row-gap: 30px;
     }
     .stat-number {
         font-size: 26px;
     }
     .stat-label {
-        font-size: 12px;
+        font-size: 13px;
     }
 }

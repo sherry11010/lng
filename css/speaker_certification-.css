@@ -8,7 +8,7 @@
 .speaker-cert-section- .container { max-width: 1600px; margin: 0 auto; }
 
 .speaker-cert-section- .section-header { text-align: center; margin-bottom: 40px; }
-.speaker-cert-section- .section-header h2 { color: #002060; font-size: 28px; margin: 0 0 10px 0; text-transform: uppercase; }
+.speaker-cert-section- .section-header h2 { color: var(--lng-title); font-size: 28px; margin: 0 0 10px 0; text-transform: uppercase; }
 .speaker-cert-section- .section-header p { color: #64748b; font-size: 16px; margin: 0; }
 
 .speaker-cert-section- .certificate-carousel {
@@ -19,7 +19,7 @@
     border-radius: 8px;
     background: #ffffff;
     box-shadow: 0 15px 35px rgba(26, 54, 93, 0.08);
-    border-top: 5px solid #2563eb;
+    border-top: 5px solid var(--lng-accent-title);
 }
 
 .speaker-cert-section- .carousel-track- {
@@ -108,10 +108,16 @@
     .speaker-cert-section- .cert-card {
         flex: 0 0 50%;
     }
+    .speaker-cert-section- .section-header h2 {
+        font-size: 22px;
+    }
 }
 /* 手机：1个一排 */
 @media (max-width: 640px) {
     .speaker-cert-section- .cert-card {
         flex: 0 0 100%;
+    }
+    .speaker-cert-section- .section-header h2 {
+        font-size: 22px;
     }
 }

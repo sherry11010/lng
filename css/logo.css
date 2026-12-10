@@ -1,7 +1,7 @@
 
 .partners-section {
     /*background-color:#ffffff;*/
-    background-color: #f6f7f8;
+    background-color: var( --lng-bg);
 
     padding: 40px 20px;
     overflow: hidden;
@@ -18,8 +18,8 @@
     /*font-size: 1.6rem;*/
     font-size: 28px;
     margin-bottom: 40px;
-    color: #1a2a3a;
-    border-bottom: 1px solid #1e1f22;
+    color: var( --lng-title);
+    border-bottom: 1px solid var( --lng-border);
     padding-bottom: 12px;
     /*display: inline-block;*/
     font-weight: 700;
@@ -58,4 +58,12 @@
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
+}
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+.partners-title{
+    font-size: 22px;
+
+}
 }

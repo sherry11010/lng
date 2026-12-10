@@ -54,7 +54,7 @@
     max-width: 540px;
 }
 .text-area h1 {
-    font-size: 2.4rem;
+    /*font-size: 2.4rem;*/
     line-height: 1.35;
     margin-bottom: 16px;
 }
@@ -62,11 +62,13 @@
     font-size: 1rem;
     opacity: 0.9;
     margin-bottom: 10px;
+    color: var(--lng-accent-title);
 }
 .hash-tag {
     font-size: 1.25rem;
     font-weight: bold;
     margin-bottom: 28px;
+    color: var( --lng-text-light);
 }
 
 .btn-group {
@@ -83,6 +85,8 @@
 
 .btn-purple {background-color: #7b2cbf;}
 .btn-green {background-color: #2b9348;}
+.btn-aboutUs {background-color: var( --lng-primary);}
+.btn-aboutUs:hover {background-color: var( --lng-accent);}
 
 /* 缩略图容器，彻底禁止flex挤压，稳定可见 */
 .thumb-group {

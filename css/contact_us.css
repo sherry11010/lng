@@ -1,7 +1,7 @@
 
 .contact-section {
     /*scroll-margin-top: 180px;*/
-    background: #f6f7f8;
+    background: var(--lng-bg);
     padding: 80px 0;
 }
 .contact-container {
@@ -15,7 +15,7 @@
 }
 .contact-main-title {
     font-size: 40px;
-    color: #002070;
+    color: var( --lng-primary);
     margin-bottom: 14px;
     font-weight: 700;
 }
@@ -77,7 +77,7 @@ textarea {
 }
 #submitBtn {
     padding: 16px 64px;
-    background-color: #003399;
+    background-color: var( --lng-primary);
     color: #fff;
     border: none;
     border-radius: 50px;
@@ -87,7 +87,7 @@ textarea {
     transition: 0.25s ease;
 }
 #submitBtn:hover {
-    background-color: #002070;
+    background-color: var( --lng-accent);
 }
 #submitBtn:disabled {
     background: #6988c2;

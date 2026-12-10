@@ -1,7 +1,7 @@
 
 /* Footer 外层容器 */
 .footer-wrap {
-    background: #002080;
+    background: var(--lng-primary);
     color: #fff;
     padding: 20px 5vw;
     display: flex;
@@ -141,77 +141,37 @@ display: flex;
         text-align: center;
     }
     .footer-logo-img {
-        width: 110px;
+        width: 180px;
     }
     .footer-logo-text {
-        font-size: 30px;
+        font-size: 20px;
     }
     .footer-middle {
         gap: 30px;
     }
     .contact-title-top {
-        font-size: 22px;
+        font-size: 20px;
     }
     .contact-block p:first-of-type {
-        font-size: 18px;
+        font-size: 16px;
     }
     .contact-block .name {
-        font-size: 24px;
+        font-size: 18px;
     }
     .contact-block .email {
-        font-size: 20px;
+        font-size: 18px;
     }
     .footer-right {
         flex: none;
         text-align: center;
     }
     .summit-title {
-        font-size: 28px;
+        font-size: 20px;
     }
     .summit-date-loc {
         font-size: 14px;
     }
     .whatsapp-icon {
-        width: 110px;
-    }
-}
-
-/* ========== 手机 480px 适配 ========== */
-@media screen and (max-width: 480px) {
-    .footer-wrap {
-        padding: 24px 3vw;
-        gap: 30px;
-    }
-    .footer-logo-img {
-        width: 90px;
-    }
-    .footer-logo-text {
-        font-size: 24px;
-    }
-    /* 中间联系改为单列堆叠 */
-    .footer-middle {
-        grid-template-columns: 1fr;
-        gap: 32px;
-    }
-    .contact-title-top {
-        font-size: 19px;
-    }
-    .contact-block p:first-of-type {
-        font-size: 16px;
-    }
-    .contact-block .name {
-        font-size: 20px;
-    }
-    .contact-block .email {
-        font-size: 17px;
-    }
-    .summit-title {
-        font-size: 22px;
-    }
-    .summit-date-loc {
-        font-size: 12px;
-    }
-    .whatsapp-icon {
-        width: 90px;
+        width: 80px;
     }
 }

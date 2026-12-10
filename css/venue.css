@@ -16,7 +16,7 @@
     /*
 如果酒店没确定，就填加这个
 */
-    display: none;
+    /*display: none;*/
 }
 .venue-section-header {
     text-align: center;
@@ -24,7 +24,7 @@
 }
 .venue-main-title {
     font-size: 36px;
-    color: #002070;
+    color: var(--lng-title);
     margin-bottom: 12px;
     font-weight: 700;
 }
@@ -40,19 +40,19 @@
 }
 .venue-info h3 {
     font-size: 28px;
-    color: #002070;
+    color: var(--lng-text);
     margin-bottom: 14px;
 }
 .venue-address-text {
-    font-size: 17px;
-    color: #003399;
+    font-size: 20px;
+    color: var(--lng-text);
     font-weight: 500;
     margin-bottom: 24px;
 }
 .venue-desc p {
-    font-size: 16px;
+    font-size: 20px;
     line-height: 1.75;
-    color: #333;
+    color: var(--lng-text);
     margin-bottom: 16px;
 }
 .venue-traffic {
@@ -60,7 +60,7 @@
 }
 .venue-traffic h4 {
     font-size: 20px;
-    color: #002070;
+    color: var(--lng-text);
     margin-bottom: 16px;
 }
 .venue-traffic li {
@@ -72,7 +72,7 @@
 .venue-btn {
     display: inline-block;
     padding: 14px 34px;
-    background: #003399;
+    background: var(--lng-primary);
     color: #fff;
     text-decoration: none;
     border-radius: 50px;
@@ -81,7 +81,7 @@
     transition: 0.25s ease;
 }
 .venue-btn:hover {
-    background: #002070;
+    background: var(--lng-accent);
 }
 #mapIframe {
     width: 100%;
@@ -101,7 +101,7 @@
 }
 @media (max-width: 768px) {
     .venue-main-title {
-        font-size: 28px;
+        font-size: 24px;
     }
     .venue-info h3 {
         font-size: 24px;

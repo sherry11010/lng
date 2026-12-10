@@ -1,7 +1,7 @@
 
 .attend-section {
     padding: 60px 0;
-    background: #f8f9fa;
+    background: var(--lng-bg);
 }
 .tar-container {
     max-width: 1400px;
@@ -10,8 +10,9 @@
     text-align: center;
 }
 .section-title {
-    font-size: 34px;
-    color: #002060;
+    font-size: 28px;
+    /*color: #002060;*/
+    color: var(--lng-primary);
     display: inline-block;
     margin-bottom: 20px;
     font-weight: 700;
@@ -21,8 +22,8 @@
     margin: 0 auto 45px;
     text-align: center;
     line-height: 1.7;
-    color: #444444;
-    font-size: 24px;
+    color: var(--lng-text-soft);
+    font-size: 20px;
 }
 
 .tab-nav {
@@ -33,9 +34,8 @@
 }
 .tab-btn {
     padding: 11px 30px;
-    border: 2px solid #003399;
+    border: 2px solid var(--lng-primary);
     background: #fff;
-    color: #003399;
     border-radius: 50px;
     font-size: 16px;
     cursor: pointer;
@@ -44,7 +44,7 @@
 }
 .tab-btn.active,
 .tab-btn:hover {
-    background: #003399;
+    background: var(--lng-primary);
     color: #fff;
 }
 
@@ -59,7 +59,7 @@
     max-width: 1400px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 18px;
     text-align: left;
 }
@@ -72,6 +72,7 @@
 
 /* ========== 平板 768px 适配 ========== */
 @media screen and (max-width: 768px) {
+
     .attend-section {
         padding: 40px 0;
     }
@@ -79,11 +80,11 @@
         padding: 0 20px;
     }
     .section-title {
-        font-size: 26px;
+        font-size: 22px;
     }
     .section-intro {
         margin-bottom: 30px;
-        font-size: 24px;
+        font-size: 20px;
     }
     .tab-nav {
         gap: 12px;
@@ -97,44 +98,5 @@
     .attend-list {
         grid-template-columns: repeat(1, 1fr);
         gap: 16px;
-    }
-}
-
-/* ========== 手机 480px 核心响应式修复 ========== */
-@media screen and (max-width: 480px) {
-    .attend-section {
-        padding: 30px 0;
-    }
-    .tar-container {
-        padding: 0 16px;
-    }
-    .section-title {
-        font-size: 22px;
-        margin-bottom: 12px;
-    }
-    .section-intro {
-        font-size: 13px;
-        margin-bottom: 22px;
-        line-height: 1.6;
-    }
-    /* 标签栏自动换行，自适应屏幕宽度 */
-    .tab-nav {
-        flex-wrap: wrap;
-        row-gap: 10px;
-        column-gap: 10px;
-    }
-    .tab-btn {
-        flex: 1;
-        min-width: 120px;
-        padding: 8px 10px;
-        font-size: 14px;
-    }
-    /* 手机单列卡片，铺满屏幕，不拥挤 */
-    .attend-list {
-        grid-template-columns: 1fr;
-        gap: 14px;
-    }
-    .attend-item {
-        padding: 12px 16px;
     }
 }

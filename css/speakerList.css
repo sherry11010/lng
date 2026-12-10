@@ -24,7 +24,7 @@
 
 .section-header h2 {
     font-size: 28px;
-    color: #002060;
+    color: var(--lng-title);
     position: relative;
 }
 
@@ -294,6 +294,9 @@
     .speakers {
         padding: 40px 30px;
     }
+    .section-header h2 {
+        font-size: 22px;
+    }
 }
 @media (max-width:768px) {
     .speakers-grid {
@@ -305,6 +308,9 @@
     .modal-photo {
         margin:0 auto 20px;
     }
+    .section-header h2 {
+        font-size: 22px;
+    }
 }
 @media (max-width:480px) {
     .speakers-grid {
@@ -312,5 +318,8 @@
     }
     .speakers {
         padding:30px 15px;
+    }
+    .section-header h2 {
+        font-size: 22px;
     }
 }

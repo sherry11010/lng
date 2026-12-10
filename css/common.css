@@ -21,3 +21,29 @@ a {
 ul {
     list-style: none;
 }
+
+:root{
+    --lng-primary: #0F4C75;
+    --lng-secondary:#3282B8;
+    --lng-accent:#00D1C1;
+    --lng-bg:#EAF2F8;
+
+
+    /* —— 文字颜色 —— */
+    --lng-text: #1B3A52;          /* 正文深色，浅底上用 */
+    --lng-text-soft: #4A687E;     /* 次要说明 / 描述文字 */
+    --lng-text-light: #FFFFFF;    /* 深色底上的主文字 */
+    --lng-text-light-75: rgba(255, 255, 255, 0.75); /* 深底上次要文字 */
+    --lng-text-muted: #8AA6B8;     /* 占位符 / 弱化辅助文字 */
+
+    /* —— 块标题颜色 —— */
+    --lng-title: #0F4C75;          /* 浅底页面大标题（sec-title） */
+    --lng-title-light: #FFFFFF;    /* 深蓝/Banner 上的标题 */
+    --lng-subtitle: #3282B8;      /* 卡片小标题 / 副标题 */
+    --lng-accent-title: #00D1C1;  /* 强调标题、高亮关键词 */
+
+    /* —— 辅助 —— */
+    --lng-border: #D6E5EF;         /* 浅色边框 / 分隔线 */
+    --lng-card-bg: #FFFFFF;        /* 卡片白底 */
+    --lng-overlay: rgba(15, 76, 117, 0.55); /* 图片遮罩 */
+}
