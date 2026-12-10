@@ -134,7 +134,7 @@ display: flex;
     .footer-wrap {
         flex-direction: column;
         padding: 30px 4vw;
-        gap: 36px;
+        gap: 24px;
     }
     .footer-left {
         flex: none;
@@ -150,23 +150,23 @@ display: flex;
         gap: 30px;
     }
     .contact-title-top {
-        font-size: 20px;
+        font-size: 16px;
     }
     .contact-block p:first-of-type {
         font-size: 16px;
     }
     .contact-block .name {
-        font-size: 18px;
+        font-size: 16px;
     }
     .contact-block .email {
-        font-size: 18px;
+        font-size: 16px;
     }
     .footer-right {
         flex: none;
         text-align: center;
     }
     .summit-title {
-        font-size: 20px;
+        font-size: 18px;
     }
     .summit-date-loc {
         font-size: 14px;
