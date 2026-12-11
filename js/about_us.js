@@ -3,8 +3,8 @@ const aboutConfig = {
     // 左侧大标题
     // titleText: `APAC'S LEADING<br>EVENT FOR<br>ADVANCING<br>SUSTAINABLE<br>AVIATION FUELS (SAF)`,
     // 左侧替换图片地址
-    leftImgSrc: "../pics/about_us.png",
-    leftImgAlt: "SAF summit introduction"
+    leftImgSrc: "../pics/about_us.jpg",
+    leftImgAlt: "LNG summit introduction"
 };
 
 // 获取DOM元素

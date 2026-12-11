@@ -1,13 +1,13 @@
 const slideConfig = {
     bgImgs: [
-        "../pics/banner_1.png",
-        "../pics/banner_2.png",
-        "../pics/banner_3.png"
+        "../pics/banner_1.jpg",
+        "../pics/banner_2.jpg",
+        "../pics/banner_3.jpg"
     ],
     thumbImgs: [
-        "../pics/banner_1.png",
-        "../pics/banner_2.png",
-        "../pics/banner_3.png"
+        "../pics/banner_1.jpg",
+        "../pics/banner_2.jpg",
+        "../pics/banner_3.jpg"
     ],
     autoPlayTime: 1500,
     currentIndex: 0

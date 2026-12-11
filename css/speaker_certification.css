@@ -33,6 +33,7 @@
 .speaker-cert-section .cert-card {
     flex: 0 0 25%; /* 电脑端一屏显示 2 张 */
     padding: 10px; /* 只留一点点缝隙 */
+    pointer-events: none; /* 让这个元素不接收鼠标点击事件 */
 }
 
 .speaker-cert-section .cert-card img {
@@ -43,8 +44,10 @@
     border: 1px solid #e2e8f0;
     background-color: #fff;
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    cursor: pointer; /* 提示用户可以点击 */
+
     transition: transform 0.3s;
+
+    user-select: none;    /* 禁止文字/图片选中 */
 }
 
 /* 鼠标悬停稍微放大一点点 */
