@@ -4,3 +4,10 @@
 .stat:last-child{border:0}
 .stat strong{display:block;font:800 2rem Manrope;color:var(--navy)}
 .stat span{font-size:.8rem;color:var(--muted);font-weight:700}
+
+@media(max-width:760px){
+    .stats-panel{grid-template-columns:repeat(2,1fr);gap:20px}
+    .stat:nth-child(2){border:0}
+    .stat strong{font-size:1.7rem}
+
+}

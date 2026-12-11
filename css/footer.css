@@ -14,22 +14,52 @@
     gap: 32px;
 }
 .footer-col h3 {
-    font-size: 28px;
+    font-size: 24px;
     margin: 0 0 12px;
     color: #ffffff;
 }
 .footer-col h4 {
-    font-size: 24px;
+    font-size: 22px;
     margin: 0 0 12px;
 }
 .footer-col h5 {
     font-size: 20px;
     margin: 20px 0 8px;
+    color: #fff;
+    font-weight: 500;
 }
-.footer-date, .footer-link-row {
+/* 统一区块标题：Exhibition / Programme / Media Enquiries */
+.enquiry-title {
+    color: #fff;
+    font-size: 17px;
+    margin: 18px 0 6px;
+    font-weight: 500;
+}
+.footer-date,
+.footer-link-row {
     color: #93c5e8;
     font-size: 18px;
     margin: 0 0 20px;
+}
+.footer-email {
+    color: #93c5e8;
+    font-size: 18px;
+    margin: 0 0 10px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.footer-email:hover {
+    color: #ffffff;
+}
+.whatsapp-link {
+    color: #39d353;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+.whatsapp-link:hover {
+    opacity: 0.8;
 }
 .social-links {
     display: flex;
@@ -46,6 +76,10 @@
     color: white;
     text-decoration: none;
     font-size: 22px;
+    transition: background 0.2s ease;
+}
+.social-icon:hover {
+    background: #444;
 }
 .divider-line {
     border-bottom: 1px solid #333;
@@ -56,34 +90,20 @@
     margin: 0 0 12px;
 }
 .footer-logo {
-    /*background: transparent;*/
     padding: 0;
     display: inline-block;
     line-height: 0;
 }
-.footer-logo img{
+.footer-logo img {
     display: block;
-    max-width: 160px;       /* 控制 Logo 宽度 */
+    max-width: 160px;
     width: 100%;
     height: auto;
-    opacity: 0.85;          /* 让它暗一点，融入 footer */
+    opacity: 0.85;
     filter: brightness(0.9);
     margin-top: 6px;
-    border-radius:6px; /* 微调垂直位置 */
-
+    border-radius: 6px;
 }
-.footer-email {
-    color: #93c5e8;
-    font-size: 18px;
-    margin: 0 0 10px;
-}
-.whatsapp-link {
-    color: #39d353;
-    font-size: 20px;
-    text-decoration: none;
-    font-weight: 500;
-}
-
 .copyright {
     margin-top: 40px;
     padding-top: 20px;
@@ -92,9 +112,37 @@
     color: #aaa;
     font-size: 14px;
 }
-/* 移动端适配：变成单列 */
-@media (max-width:768px) {
+
+/* 移动端 */
+@media (max-width: 768px) {
     .footer-grid {
         grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .site-footer {
+        padding: 40px 16px 24px;
+    }
+    .footer-col h3 {
+        font-size: 20px;
+    }
+    .footer-col h4 {
+        font-size: 18px;
+    }
+    .footer-col h5,
+    .enquiry-title {
+        font-size: 16px;
+    }
+    .footer-email,
+    .footer-date,
+    .footer-link-row {
+        font-size: 16px;
+    }
+    .whatsapp-link {
+        font-size: 18px;
+    }
+    .social-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 18px;
     }
 }
