@@ -1,7 +1,7 @@
 // ===================== 配置区：只在这里改logo地址、alt文字 =====================
 const logoList = [
 
-    {src: "../logos/1.png", alt: ""},
+    {src: "../logos/4.png", alt: ""},
     {src: "../logos/2.png", alt: ""},
     {src: "../logos/3.png", alt: ""},
     {src: "../logos/4.png", alt: ""},

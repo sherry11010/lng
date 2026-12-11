@@ -1,192 +1,100 @@
-
-/* Footer 外层容器 */
-.footer-wrap {
-    background: var(--lng-primary);
+.site-footer {
+    background-color: var(--lng-primary);
     color: #fff;
-    padding: 20px 5vw;
-    display: flex;
-    /*align-items: flex-start;*/
-    align-items: center;
-    justify-content: center;
-    /*justify-content: space-between;*/
-    gap: 120px;
+    padding: 60px 20px 30px;
+    font-family: sans-serif;
 }
-
-/* 左侧Logo区域 */
-.footer-left {
-    height: 100%;
-    /*flex: 0 0 160px;*/
-    flex: 1 1 auto;
-    max-width: 240px;
-display: flex;
-    flex-direction: column;
-    align-items: center; /* 图片+文字全部水平居中 */
-
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
 }
-.footer-logo-img {
-    width: 100%;
-    /*height: auto;*/
-    height: 100%;
-    margin-bottom: 12px;
-}
-.footer-logo-text {
-    font-size: 26px;
-    font-weight: bold;
-    text-align: center;
-}
-
-/* 中间联系板块 */
-.footer-middle {
-    /*flex: 1;*/
+.footer-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 40px;
-    text-align: left;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
 }
-.contact-title-top {
-    color: #86e8f0;
+.footer-col h3 {
+    font-size: 28px;
+    margin: 0 0 12px;
+    color: #ffffff;
+}
+.footer-col h4 {
+    font-size: 24px;
+    margin: 0 0 12px;
+}
+.footer-col h5 {
     font-size: 20px;
-    /*margin-bottom: 12px;*/
-    grid-column: 1 / -1; /* 跨两栏居中 */
+    margin: 20px 0 8px;
 }
-.contact-block p:first-of-type {
-    font-size: 16px;
-    margin-bottom: 12px;
-    line-height: 1.3;
-}
-.contact-block .name {
-    font-size: 16px;
-    color: #86e8f0;
-    margin-bottom: 16px;
-}
-.contact-block .email {
-    font-size: 16px;
-    color: #fff;
-    text-decoration: underline;
-    display: inline-block;
-}
-
-/* 右侧峰会+WhatsApp */
-.footer-right {
-    flex: 0 0 260px;
-    text-align: right;
-
-}
-
-.summit-title {
-    font-size: 20px;
-    /*font-weight: 300;*/
-    margin-bottom: 2px;
-}
-.summit-date-loc {
+.footer-date, .footer-link-row {
+    color: #93c5e8;
     font-size: 18px;
-    margin-bottom: 20px;
-    opacity: 0.9;
+    margin: 0 0 20px;
+}
+.social-links {
+    display: flex;
+    gap: 16px;
+    margin: 20px 0;
+}
+.social-icon {
+    width: 56px;
+    height: 56px;
+    background: #2c2926;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+}
+.divider-line {
+    border-bottom: 1px solid #333;
+    margin: 24px 0;
+}
+.organised-label {
+    color: #93c5e8;
+    margin: 0 0 12px;
+}
+.footer-logo {
+    /*background: transparent;*/
+    padding: 0;
+    display: inline-block;
+    line-height: 0;
+}
+.footer-logo img{
+    display: block;
+    max-width: 160px;       /* 控制 Logo 宽度 */
+    width: 100%;
+    height: auto;
+    opacity: 0.85;          /* 让它暗一点，融入 footer */
+    filter: brightness(0.9);
+    margin-top: 6px;
+    border-radius:6px; /* 微调垂直位置 */
+
+}
+.footer-email {
+    color: #93c5e8;
+    font-size: 18px;
+    margin: 0 0 10px;
 }
 .whatsapp-link {
-    display: inline-block;
-}
-.whatsapp-icon {
-    width: 80px;
-    /*height: 80px;*/
-    border-radius: 50%;
-    transition: transform 0.2s ease;
-     /*添加脉冲动画 */
-    animation: pulse 2s infinite;
-
-}
-.whatsapp-icon:hover {
-    /*transform: scale(1.05);*/
-    transform: scale(1.1);
+    color: #39d353;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: 500;
 }
 
-/* 脉冲呼吸动画 */
-@keyframes pulse {
-    0% {
-
-        transform: scale(1);
-        box-shadow:
-                0 0 0 0 rgba(37, 211, 102, 0.7),
-                0 0 0 10px rgba(37, 211, 102, 0.4),
-                0 0 0 20px rgba(37, 211, 102, 0.2);
-
-    }
-    70% {
-        transform: scale(1.05);
-        box-shadow:
-                0 0 0 8px rgba(37, 211, 102, 0),
-                0 0 0 20px rgba(37, 211, 102, 0),
-                0 0 0 35px rgba(37, 211, 102, 0);
-    }
-    100% {
-        transform: scale(1);
-        box-shadow:
-                0 0 0 0 rgba(37, 211, 102, 0),
-                0 0 0 0 rgba(37, 211, 102, 0),
-                0 0 0 0 rgba(37, 211, 102, 0);
-
-
-    }
+.copyright {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
 }
-
-/* ========== 手机 390px（iPhone 13）适配 ========== */
-@media screen and (max-width: 390px) {
-    .footer-wrap {
-        padding: 24px 5vw;
-        gap: 20px;
-    }
-
-    .footer-logo-img {
-        width: 150px;
-        max-height: 84px;
-    }
-
-    .footer-logo-text {
-        font-size: 18px;
-    }
-
-    /* 中间联系区改为单列，避免两栏在窄屏挤成一团 */
-    .footer-middle {
+/* 移动端适配：变成单列 */
+@media (max-width:768px) {
+    .footer-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
-        text-align: center;
-    }
-
-    .contact-block p:first-of-type,
-    .contact-block .name,
-    .contact-block .email {
-        font-size: 15px;
-    }
-
-    .summit-title {
-        font-size: 16px;
-    }
-
-    .summit-date-loc {
-        font-size: 13px;
-        margin-bottom: 16px;
-    }
-
-    .whatsapp-icon {
-        width: 64px; /* 手机上缩小按钮，脉冲阴影范围同步减小 */
-    }
-
-    @keyframes pulse {
-        0% {
-            transform: scale(1);
-            box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7),
-            0 0 0 8px rgba(37, 211, 102, 0.4),
-            0 0 0 16px rgba(37, 211, 102, 0.2);
-        }
-        70% {
-            transform: scale(1.05);
-            box-shadow: 0 0 0 6px rgba(37, 211, 102, 0),
-            0 0 0 16px rgba(37, 211, 102, 0),
-            0 0 0 26px rgba(37, 211, 102, 0);
-        }
-        100% {
-            transform: scale(1);
-            box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
-        }
     }
 }

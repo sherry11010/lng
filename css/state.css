@@ -1,57 +1,6 @@
-/* Stats Section 桌面默认4栏 */
-.stats {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    background: var(--lng-secondary);
-
-    padding: 5px 5px;
-    gap: 20px;
-}
-
-.stat-item {
-    text-align: center;
-    color: white;
-}
-
-.stat-number {
-    font-size: 28px;
-    font-weight: bold;
-    margin-bottom: 2px;
-}
-
-.stat-label {
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-bottom: 2px;
-}
-
-/* 平板 768px以下：2栏布局 */
-@media screen and (max-width: 768px) {
-    .stats {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 5px 5px;
-        row-gap: 30px;
-    }
-    .stat-number {
-        font-size: 26px;
-    }
-    .stat-label {
-        font-size: 13px;
-    }
-}
-
-/* 手机 480px以下：单栏上下堆叠 */
-@media screen and (max-width: 480px) {
-    .stats {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 5px 5px;
-        row-gap: 30px;
-    }
-    .stat-number {
-        font-size: 26px;
-    }
-    .stat-label {
-        font-size: 13px;
-    }
-}
+.hero-stats{position:relative;z-index:2;margin-top:-65px}
+.stats-panel{background:#fff;box-shadow:var(--shadow);border-radius:12px;display:grid;grid-template-columns:repeat(4,1fr);padding:26px 20px}
+.stat{text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat strong{display:block;font:800 2rem Manrope;color:var(--navy)}
+.stat span{font-size:.8rem;color:var(--muted);font-weight:700}

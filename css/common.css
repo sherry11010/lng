@@ -46,4 +46,7 @@ ul {
     --lng-border: #D6E5EF;         /* 浅色边框 / 分隔线 */
     --lng-card-bg: #FFFFFF;        /* 卡片白底 */
     --lng-overlay: rgba(15, 76, 117, 0.55); /* 图片遮罩 */
+
+
 }
+:root{--navy:#071d36;--navy2:#0c2d50;--blue:#0877bd;--cyan:#35b8d6;--ink:#14283d;--muted:#65788b;--paper:#f4f7fa;--line:#dce5ed;--white:#fff;--gold:#e9b85b;--radius:18px;--shadow:0 18px 55px rgba(5,30,55,.12)}

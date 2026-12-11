@@ -1,0 +1,72 @@
+:root {
+    --lng-accent: #0877bd;
+    --line: #dce5ed;
+    --shadow: 0 4px 16px rgba(7,29,54,.12);
+}
+
+.featured_speaker_track_container {
+    position: relative;
+    max-width: 1600px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 15px 35px rgba(26, 54, 93, 0.08);
+    border-top: 5px solid var(--lng-accent);
+}
+
+.featured_speaker_track {
+    display: flex;
+    width: max-content;
+    gap: 5px;
+    animation: marquee 35s linear infinite;
+}
+.featured_speaker_track:hover {
+    animation-play-state: paused;
+}
+@keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* 改成 320px 宽，锁比例 10 / 11.4 */
+.speaker_photo {
+    width: 320px;
+    aspect-ratio: 10 / 11.4;
+    flex: 0 0 auto;
+    box-shadow: var(--shadow);
+    background: rgb(255, 255, 255);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.speaker_photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    border-radius: 4px;
+    border: 1px solid #e2e8f0;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.speaker_photo img:hover {
+    transform: scale(1.03);
+}
+
+@media (max-width: 992px) {
+    .speaker_photo {
+        width: 260px;
+    }
+}
+@media (max-width: 768px) {
+    .speaker_photo {
+        width: 180px;
+    }
+    .featured_speaker_track {
+        animation-duration: 25s;
+    }
+}
