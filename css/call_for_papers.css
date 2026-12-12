@@ -8,7 +8,7 @@
     padding: 0 24px;
     display: grid;
     grid-template-columns: 50% 50%;
-    align-items: center;
+    align-items: start;
 }
 
 /* 大屏左侧：背景图 + 叠加文字 */
@@ -43,7 +43,7 @@
 /* 右侧文字 */
 .call-speaker-right {
     background: #ffffff;
-    padding: 32px 24px;
+    padding: 10px 0 0 30px;
     color: #333;
 }
 .right-title {
@@ -71,6 +71,22 @@
     font-size: 18px;
     margin-top: 24px;
     line-height: 1.6;
+}
+
+.call_submit-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    background: var(--lng-primary);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+.submit-btn:hover {
+    background: var(--lng-accent);
 }
 
 /* 手机：上下结构 */
